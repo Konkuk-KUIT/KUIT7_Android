@@ -102,5 +102,6 @@ Contribute 버튼을 눌러서 Open pull request 를 누릅니다.
 > 기타 문의사항이나 질문사항, 그 외 하고싶은 말씀이 있다면 작성해주세요!
 
 다 채우셨다면 하단에 Create pull request 를 눌러 완성하시면 됩니다 !
+커밋용 수정 문구
 
 <img src="https://github.com/user-attachments/assets/c23e33f7-ef43-4fc2-8cd0-35b2cc601111" width="600"/>
