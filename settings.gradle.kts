@@ -22,5 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "KUIT7week1"
+rootProject.name = "My Application"
 include(":app")
+ 

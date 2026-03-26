@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.kuit7"
+    namespace = "com.example.myapplication"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.kuit7"
+        applicationId = "com.example.myapplication"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
